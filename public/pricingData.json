@@ -1,0 +1,91 @@
+[
+  {
+    "id": 1,
+    "name": "Free",
+    "price": "$0/month",
+    "description": "Get started with basic features at no cost.",
+    "features": [
+      "1 Project",
+      "Community Support",
+      "500MB Storage",
+      "Basic Analytics"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Starter",
+    "price": "$9/month",
+    "description": "Perfect for individuals or small side projects.",
+    "features": [
+      "3 Projects",
+      "Email Support",
+      "2GB Storage",
+      "Basic Integrations"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Growth",
+    "price": "$19/month",
+    "description": "For freelancers and small teams growing steadily.",
+    "features": [
+      "10 Projects",
+      "Priority Email Support",
+      "10GB Storage",
+      "Custom Branding",
+      "Team Collaboration"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pro",
+    "price": "$39/month",
+    "description": "Advanced features for professionals and agencies.",
+    "features": [
+      "25 Projects",
+      "Advanced Analytics & Reports",
+      "20GB Storage",
+      "Integrations with Slack, Zapier",
+      "Role-based Access Control"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Business",
+    "price": "$79/month",
+    "description": "Best for businesses managing multiple clients.",
+    "features": [
+      "Unlimited Projects",
+      "50GB Storage",
+      "24/7 Priority Support",
+      "API Access",
+      "Dedicated Onboarding"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Premium",
+    "price": "$149/month",
+    "description": "For enterprises that need scale and reliability.",
+    "features": [
+      "Unlimited Projects",
+      "100GB Storage",
+      "Advanced Security Features",
+      "Custom Integrations",
+      "Dedicated Account Manager"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Enterprise",
+    "price": "Custom",
+    "description": "Tailored enterprise solutions with compliance & SLA.",
+    "features": [
+      "Unlimited Everything",
+      "Dedicated Infrastructure",
+      "Compliance & SLA Guarantee",
+      "Onboarding & Training",
+      "Custom Contract"
+    ]
+  }
+]
